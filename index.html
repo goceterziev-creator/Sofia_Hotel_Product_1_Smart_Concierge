@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sofia Hotel — Smart Concierge Layer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>Sofia Hotel</h1>
+  <p>Smart Concierge Layer • 24/7 Digital Reception</p>
+</header>
+
+<section class="card">
+  <h2>What This Layer Adds</h2>
+  <ul>
+    <li>✔ 24/7 AI Guest Communication</li>
+    <li>✔ Automated Upsell (Parking, Transfer, Early Check-in)</li>
+    <li>✔ Business & Leisure Scenarios</li>
+    <li>✔ Reduced Reception Workload</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Revenue Upsell Preview</h2>
+  <div class="upsell-box">
+    <label><input type="checkbox" id="parking"> Add Parking (€15 / night)</label>
+    <label><input type="checkbox" id="transfer"> Airport Transfer (€30)</label>
+    <label><input type="checkbox" id="late"> Late Checkout (€25)</label>
+  </div>
+
+  <div class="result">
+    Estimated Upsell Revenue: € <span id="total">0</span>
+  </div>
+</section>
+
+<div class="chat-button" onclick="toggleChat()">Chat with Sofia Hotel Assistant</div>
+
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-header">Sofia Hotel Assistant</div>
+  <div class="chat-body">
+    <p>👋 Добре дошли в Sofia Hotel!</p>
+    <p>• Разполагаме с охраняем паркинг.</p>
+    <p>• Предлагаме летищен трансфер.</p>
+    <p>• Имаме конферентна зала за бизнес гости.</p>
+    <p>• Закуската е включена в повечето тарифи.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
